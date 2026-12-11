@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "layers": [
+    {
+      "x": 0.5,
+      "y": 0.5,
+      "scale": 1.0,
+      "dx": 0,
+      "dy": 0,
+      "bend": 0,
+      "sensitivity": 1,
+      "duration": 0.2,
+      "code": "any",
+      "name": "Body",
+      "image": "bongoparty-layers/5a282002ff919473d1c6e350d460238e3c018b35c20c880fdd1ad7ab80f83ae1.png",
+      "alternate": null,
+      "trigger": "always",
+      "mode": "show"
+    },
+    {
+      "x": 0.5,
+      "y": 0.5,
+      "scale": 1.0,
+      "dx": 0,
+      "dy": 0,
+      "bend": 0,
+      "sensitivity": 1,
+      "duration": 0.2,
+      "code": "any",
+      "name": "Key hand",
+      "image": "bongoparty-layers/f7f54cebf04b3247b894d85a499341d49a400254d4ef0fe2794aa88ea19e4480.png",
+      "alternate": "bongoparty-layers/89d0e5c17c6b53e06b007aa617f4968f331e5b734b1f3b461f7873ad09fa1fc5.png",
+      "trigger": "key",
+      "mode": "replace"
+    }
+  ]
+}
